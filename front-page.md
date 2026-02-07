@@ -23,7 +23,7 @@ Tsukuyomi 是一个 "Bring Your Own Key" (自带密钥) 的应用。您需要配
    - **Moonshot (Kimi)**: 支持 **Kimi-k2.5**, **Kimi-v1.5**。
 3. 点击 **保存** 并测试连接。
 
-> 💡 **提示**: 详细配置指南请参阅 [[ai-models-guide|AI 模型配置]]。
+> 💡 **提示**: 详细配置指南请参阅 [[AI 模型配置|ai-models-guide]]。
 
 ### 2. 📚 创建书籍
 
@@ -34,7 +34,7 @@ Tsukuyomi 是一个 "Bring Your Own Key" (自带密钥) 的应用。您需要配
    - **自动抓取**: 粘贴小说源站链接（如 `ncode.syosetu.com`, `novel18.syosetu.com`, `kakuyomu.jp`, `syosetu.org`），系统会自动抓取元数据。
    - **JSON 导入**: 导入之前导出的 JSON 文件。
 
-> 💡 **提示**: 详细操作指南请参阅 [[books-page-guide|书籍列表页]] 和 [[library-guide|主页介绍]]。
+> 💡 **提示**: 详细操作指南请参阅 [[书籍列表页|books-page-guide]] 和 [[主页介绍|library-guide]]。
 
 ### 3. 📝 开始翻译
 
@@ -44,7 +44,7 @@ Tsukuyomi 是一个 "Bring Your Own Key" (自带密钥) 的应用。您需要配
 4. 选择翻译选项（翻译全部、翻译未译或重译全部）。
 5. 坐下来，看着 AI 为您实时生成流畅的译文。
 
-> 💡 **提示**: 详细翻译功能请参阅 [[book-details-translation|AI 翻译功能]] 和 [[book-details-overview|书籍详情页概览]]。
+> 💡 **提示**: 详细翻译功能请参阅 [[AI 翻译功能|book-details-translation]] 和 [[书籍详情页概览|book-details-overview]]。
 
 ---
 
@@ -62,7 +62,7 @@ Tsukuyomi 是一个 "Bring Your Own Key" (自带密钥) 的应用。您需要配
 - **搜索与替换**: 支持全章节搜索和批量替换功能
 - **撤销/重做**: 支持最多 50 次操作历史
 
-> 💡 **提示**: 详细编辑功能请参阅 [[book-details-editing|内容编辑功能]]。
+> 💡 **提示**: 详细编辑功能请参阅 [[内容编辑功能|book-details-editing]]。
 
 ### 🧩 术语表 (Glossary)与一致性
 
@@ -79,7 +79,7 @@ Tsukuyomi 是一个 "Bring Your Own Key" (自带密钥) 的应用。您需要配
   - 支持别名管理，确保所有称呼都能正确翻译。
   - 包含性别、描述、说话口吻等详细信息。
 
-> 💡 **提示**: 详细管理指南请参阅 [[book-details-terminology|术语管理]] 和 [[book-details-characters|角色设定管理]]。
+> 💡 **提示**: 详细管理指南请参阅 [[术语管理|book-details-terminology]] 和 [[角色设定管理|book-details-characters]]。
 
 ### 🤖 翻译任务类型
 
@@ -102,7 +102,7 @@ Tsukuyomi 是一个 "Bring Your Own Key" (自带密钥) 的应用。您需要配
 - **翻译未译**: 只翻译没有译文的段落
 - **重译全部**: 为所有段落创建新的译文版本
 
-> 💡 **提示**: 详细翻译任务请参阅 [[book-details-translation|AI 翻译功能]]。
+> 💡 **提示**: 详细翻译任务请参阅 [[AI 翻译功能|book-details-translation]]。
 
 ### 💬 聊天助手会话 (Chat Assistant)
 
@@ -118,7 +118,7 @@ Tsukuyomi 提供了智能聊天助手功能，让您可以随时与 AI 进行深
 
 **使用提示**: 点击右上角的 **聊天助手** 图标即可开启对话。每本书籍的聊天记录会自动保存，方便您随时回顾讨论内容。
 
-> 💡 **提示**: 详细使用指南请参阅 [[chat-assistant-guide|聊天助手]]。
+> 💡 **提示**: 详细使用指南请参阅 [[聊天助手|chat-assistant-guide]]。
 
 ### 🧠 记忆管理
 
@@ -136,7 +136,7 @@ Tsukuyomi 提供了智能聊天助手功能，让您可以随时与 AI 进行深
 - **自动应用**: AI 翻译时会自动选择相关记忆
 - **筛选功能**: 支持按类型和实体筛选记忆
 
-> 💡 **提示**: 详细管理指南请参阅 [[book-details-memory|记忆管理]]。
+> 💡 **提示**: 详细管理指南请参阅 [[记忆管理|book-details-memory]]。
 
 ### 📑 章节管理
 
@@ -149,7 +149,7 @@ Tsukuyomi 提供了智能聊天助手功能，让您可以随时与 AI 进行深
 - **折叠展开**: 支持卷的折叠和展开，方便导航
 - **移动章节**: 可以将章节移动到其他卷中
 
-> 💡 **提示**: 详细管理指南请参阅 [[book-details-chapters|章节管理]]。
+> 💡 **提示**: 详细管理指南请参阅 [[章节管理|book-details-chapters]]。
 
 ### 💾 数据同步与安全
 
@@ -165,7 +165,7 @@ Tsukuyomi 提供了智能聊天助手功能，让您可以随时与 AI 进行深
   - 从备份文件完全恢复数据，支持跨设备迁移。
   - 导出包含 AI 模型配置、书籍数据、术语表、角色设定、记忆等所有内容。
 
-> 💡 **提示**: 详细配置指南请参阅 [[settings-guide|设置说明]]。
+> 💡 **提示**: 详细配置指南请参阅 [[设置说明|settings-guide]]。
 
 ### 🛠️ 顶部工具栏
 
@@ -177,7 +177,7 @@ Tsukuyomi 提供了智能聊天助手功能，让您可以随时与 AI 进行深
 - **消息历史**: 查看系统通知和消息历史，包括成功、错误、警告和信息提示
 - **聊天助手**: 打开/关闭右侧聊天助手面板
 
-> 💡 **提示**: 详细功能说明请参阅 [[toolbar-guide|顶部工具栏]]。
+> 💡 **提示**: 详细功能说明请参阅 [[顶部工具栏|toolbar-guide]]。
 
 ---
 
@@ -244,7 +244,7 @@ A: 这通常是由于 API 网络波动或额度耗尽。请检查您的 API Key 
 
 **Q: 自动抓取支持哪些网站？**
 
-A: 目前支持以下四个网站：`ncode.syosetu.com`（小説家になろう）、`novel18.syosetu.com`（小説家になろう R18）、`kakuyomu.jp`（カクヨム）、`syosetu.org`（ハーメルン）。详细列表请参阅 [[books-page-guide|书籍列表页]]。
+A: 目前支持以下四个网站：`ncode.syosetu.com`（小説家になろう）、`novel18.syosetu.com`（小説家になろう R18）、`kakuyomu.jp`（カクヨム）、`syosetu.org`（ハーメルン）。详细列表请参阅 [[书籍列表页|books-page-guide]]。
 
 **Q: 如何反馈 Bug 或建议？**
 
@@ -290,20 +290,20 @@ A: 是的，导入会完全覆盖当前所有数据。建议导入前先导出�
 
 ## 📚 相关文档
 
-- [[front-page|快速开始]] - 本文档，核心功能介绍和快速入门
-- [[library-guide|主页介绍]] - 主页功能介绍、书籍管理和快速操作指南
-- [[books-page-guide|书籍列表页]] - 书籍列表页功能详解、搜索排序、批量操作和管理技巧
-- [[ai-models-guide|AI 模型配置]] - AI 模型的配置、管理和最佳实践指南
-- [[chat-assistant-guide|聊天助手]] - 聊天助手功能详解、使用技巧和最佳实践
-- [[toolbar-guide|顶部工具栏]] - 顶部工具栏功能详解、按钮说明和使用技巧
-- [[settings-guide|设置说明]] - 设置弹窗功能详解、配置选项和最佳实践
-- [[book-details-overview|书籍详情页概览]] - 书籍详情页整体布局、主要功能模块和使用指南
-- [[book-details-chapters|章节管理]] - 卷和章节的创建、编辑、删除、排序和组织管理
-- [[book-details-editing|内容编辑]] - 编辑模式、段落编辑、撤销重做、搜索替换等功能详解
-- [[book-details-translation|AI 翻译功能]] - AI 翻译、润色、校对功能的使用方法和最佳实践
-- [[book-details-terminology|术语管理]] - 术语库的创建、管理和使用，确保翻译一致性
-- [[book-details-characters|角色设定管理]] - 角色信息的管理和使用，提升 AI 翻译准确性
-- [[book-details-memory|记忆管理]] - 记忆库的创建和管理，为 AI 提供丰富的上下文信息
+- [[快速开始|front-page]] - 本文档，核心功能介绍和快速入门
+- [[主页介绍|library-guide]] - 主页功能介绍、书籍管理和快速操作指南
+- [[书籍列表页|books-page-guide]] - 书籍列表页功能详解、搜索排序、批量操作和管理技巧
+- [[AI 模型配置|ai-models-guide]] - AI 模型的配置、管理和最佳实践指南
+- [[聊天助手|chat-assistant-guide]] - 聊天助手功能详解、使用技巧和最佳实践
+- [[顶部工具栏|toolbar-guide]] - 顶部工具栏功能详解、按钮说明和使用技巧
+- [[设置说明|settings-guide]] - 设置弹窗功能详解、配置选项和最佳实践
+- [[书籍详情页概览|book-details-overview]] - 书籍详情页整体布局、主要功能模块和使用指南
+- [[章节管理|book-details-chapters]] - 卷和章节的创建、编辑、删除、排序和组织管理
+- [[内容编辑|book-details-editing]] - 编辑模式、段落编辑、撤销重做、搜索替换等功能详解
+- [[AI 翻译功能|book-details-translation]] - AI 翻译、润色、校对功能的使用方法和最佳实践
+- [[术语管理|book-details-terminology]] - 术语库的创建、管理和使用，确保翻译一致性
+- [[角色设定管理|book-details-characters]] - 角色信息的管理和使用，提升 AI 翻译准确性
+- [[记忆管理|book-details-memory]] - 记忆库的创建和管理，为 AI 提供丰富的上下文信息
 
 ---
 

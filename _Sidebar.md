@@ -3,28 +3,28 @@
 ---
 
 **使用指南**
-- [[front-page|快速开始]]
-- [[library-guide|主页介绍]]
-- [[books-page-guide|书籍列表页]]
-- [[ai-models-guide|AI 模型配置]]
-- [[chat-assistant-guide|聊天助手]]
-- [[toolbar-guide|顶部工具栏]]
-- [[settings-guide|设置说明]]
+- [[快速开始|front-page]]
+- [[主页介绍|library-guide]]
+- [[书籍列表页|books-page-guide]]
+- [[AI 模型配置|ai-models-guide]]
+- [[聊天助手|chat-assistant-guide]]
+- [[顶部工具栏|toolbar-guide]]
+- [[设置说明|settings-guide]]
 
 **书籍详情页**
-- [[book-details-overview|书籍详情页概览]]
-- [[book-details-chapters|章节管理]]
-- [[book-details-editing|内容编辑]]
-- [[book-details-translation|AI 翻译功能]]
-- [[book-details-terminology|术语管理]]
-- [[book-details-characters|角色设定管理]]
-- [[book-details-memory|记忆管理]]
+- [[书籍详情页概览|book-details-overview]]
+- [[章节管理|book-details-chapters]]
+- [[内容编辑|book-details-editing]]
+- [[AI 翻译功能|book-details-translation]]
+- [[术语管理|book-details-terminology]]
+- [[角色设定管理|book-details-characters]]
+- [[记忆管理|book-details-memory]]
 
 **开发者文档**
-- [[BUILD_TROUBLESHOOTING|构建故障排查]]
-- [[THEME_GUIDE|主题指南]]
-- [[TRANSLATION_GUIDE|翻译指南]]
+- [[构建故障排查|BUILD_TROUBLESHOOTING]]
+- [[主题指南|THEME_GUIDE]]
+- [[翻译指南|TRANSLATION_GUIDE]]
 
 ---
 
-**[[RELEASE_NOTES_v0.9.0|📋 更新日志]]**
+**[[📋 更新日志|RELEASE_NOTES_v0.9.0]]**

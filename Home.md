@@ -11,33 +11,33 @@
 
 ### 使用指南
 
-- **[[front-page|快速开始]]** - Tsukuyomi 翻译器核心功能介绍和快速入门
-- **[[library-guide|主页介绍]]** - 主页功能介绍、书籍管理和快速操作指南
-- **[[books-page-guide|书籍列表页]]** - 书籍列表页功能详解、搜索排序、批量操作和管理技巧
-- **[[ai-models-guide|AI 模型配置]]** - AI 模型的配置、管理和最佳实践指南
-- **[[chat-assistant-guide|聊天助手]]** - 聊天助手功能详解、使用技巧和最佳实践
-- **[[toolbar-guide|顶部工具栏]]** - 顶部工具栏功能详解、按钮说明和使用技巧
-- **[[settings-guide|设置说明]]** - 设置弹窗功能详解、配置选项和最佳实践
+- **[[快速开始|front-page]]** - Tsukuyomi 翻译器核心功能介绍和快速入门
+- **[[主页介绍|library-guide]]** - 主页功能介绍、书籍管理和快速操作指南
+- **[[书籍列表页|books-page-guide]]** - 书籍列表页功能详解、搜索排序、批量操作和管理技巧
+- **[[AI 模型配置|ai-models-guide]]** - AI 模型的配置、管理和最佳实践指南
+- **[[聊天助手|chat-assistant-guide]]** - 聊天助手功能详解、使用技巧和最佳实践
+- **[[顶部工具栏|toolbar-guide]]** - 顶部工具栏功能详解、按钮说明和使用技巧
+- **[[设置说明|settings-guide]]** - 设置弹窗功能详解、配置选项和最佳实践
 
 ### 书籍详情页
 
-- **[[book-details-overview|书籍详情页概览]]** - 书籍详情页整体布局、主要功能模块和使用指南
-- **[[book-details-chapters|章节管理]]** - 卷和章节的创建、编辑、删除、排序和组织管理
-- **[[book-details-editing|内容编辑]]** - 编辑模式、段落编辑、撤销重做、搜索替换等功能详解
-- **[[book-details-translation|AI 翻译功能]]** - AI 翻译、润色、校对功能的使用方法和最佳实践
-- **[[book-details-terminology|术语管理]]** - 术语库的创建、管理和使用,确保翻译一致性
-- **[[book-details-characters|角色设定管理]]** - 角色信息的管理和使用,提升 AI 翻译准确性
-- **[[book-details-memory|记忆管理]]** - 记忆库的创建和管理,为 AI 提供丰富的上下文信息
+- **[[书籍详情页概览|book-details-overview]]** - 书籍详情页整体布局、主要功能模块和使用指南
+- **[[章节管理|book-details-chapters]]** - 卷和章节的创建、编辑、删除、排序和组织管理
+- **[[内容编辑|book-details-editing]]** - 编辑模式、段落编辑、撤销重做、搜索替换等功能详解
+- **[[AI 翻译功能|book-details-translation]]** - AI 翻译、润色、校对功能的使用方法和最佳实践
+- **[[术语管理|book-details-terminology]]** - 术语库的创建、管理和使用,确保翻译一致性
+- **[[角色设定管理|book-details-characters]]** - 角色信息的管理和使用,提升 AI 翻译准确性
+- **[[记忆管理|book-details-memory]]** - 记忆库的创建和管理,为 AI 提供丰富的上下文信息
 
 ### 📋 更新日志
 
 查看最近的版本更新：
 
-- **[[RELEASE_NOTES_v0.9.0|v0.9.0]]** - 深度 AI 润色与校对、小说抓取与导入增强
-- **[[RELEASE_NOTES_v0.8.4|v0.8.4]]** - 批量章节摘要、AI 用户交互工具、记忆管理增强
-- **[[RELEASE_NOTES_v0.8.3|v0.8.3]]** - 章节内容懒加载、角色设定管理
-- **[[RELEASE_NOTES_v0.8.2|v0.8.2]]** - 术语管理增强、AI 工具优化
-- **[[RELEASE_NOTES_v0.8.1|v0.8.1]]** - UI 改进、性能优化
+- **[[v0.9.0|RELEASE_NOTES_v0.9.0]]** - 深度 AI 润色与校对、小说抓取与导入增强
+- **[[v0.8.4|RELEASE_NOTES_v0.8.4]]** - 批量章节摘要、AI 用户交互工具、记忆管理增强
+- **[[v0.8.3|RELEASE_NOTES_v0.8.3]]** - 章节内容懒加载、角色设定管理
+- **[[v0.8.2|RELEASE_NOTES_v0.8.2]]** - 术语管理增强、AI 工具优化
+- **[[v0.8.1|RELEASE_NOTES_v0.8.1]]** - UI 改进、性能优化
 
 [查看所有更新日志](https://github.com/rozx/Tsukuyomi/releases)
 
@@ -45,9 +45,9 @@
 
 ## 🛠️ 开发者文档
 
-- **[[BUILD_TROUBLESHOOTING|构建故障排查]]** - 构建问题诊断和解决方案
-- **[[THEME_GUIDE|主题指南]]** - 自定义主题开发指南
-- **[[TRANSLATION_GUIDE|翻译指南]]** - 为 Tsukuyomi 贡献翻译
+- **[[构建故障排查|BUILD_TROUBLESHOOTING]]** - 构建问题诊断和解决方案
+- **[[主题指南|THEME_GUIDE]]** - 自定义主题开发指南
+- **[[翻译指南|TRANSLATION_GUIDE]]** - 为 Tsukuyomi 贡献翻译
 
 ---
 

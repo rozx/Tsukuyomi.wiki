@@ -115,12 +115,12 @@
 
 ## 📚 相关指南
 
-- [[book-details-chapters|章节管理详解]]
-- [[book-details-editing|内容编辑功能]]
-- [[book-details-translation|AI 翻译功能]]
-- [[book-details-terminology|术语管理]]
-- [[book-details-characters|角色设定管理]]
-- [[book-details-memory|记忆管理]]
+- [[章节管理详解|book-details-chapters]]
+- [[内容编辑功能|book-details-editing]]
+- [[AI 翻译功能|book-details-translation]]
+- [[术语管理|book-details-terminology]]
+- [[角色设定管理|book-details-characters]]
+- [[记忆管理|book-details-memory]]
 
 ## ❓ 常见问题
 

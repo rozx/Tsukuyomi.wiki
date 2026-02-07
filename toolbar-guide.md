@@ -318,10 +318,10 @@
 
 ## 相关文档
 
-- [[front-page|快速开始]] - 了解应用的基础使用
-- [[library-guide|主页介绍]] - 书籍管理和导航
-- [[chat-assistant-guide|聊天助手]] - 详细了解右侧面板功能
-- [[settings-guide|设置说明]] - 配置同步和其他选项
+- [[快速开始|front-page]] - 了解应用的基础使用
+- [[主页介绍|library-guide]] - 书籍管理和导航
+- [[聊天助手|chat-assistant-guide]] - 详细了解右侧面板功能
+- [[设置说明|settings-guide]] - 配置同步和其他选项
 
 ---
 
