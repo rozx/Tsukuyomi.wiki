@@ -33,11 +33,11 @@
 
 查看最近的版本更新：
 
+- **[[v0.9.1|RELEASE_NOTES_v0.9.1]]** - 快速入门引导、移动端视图适配、AI 帮助查询
 - **[[v0.9.0|RELEASE_NOTES_v0.9.0]]** - 深度 AI 润色与校对、小说抓取与导入增强
 - **[[v0.8.4|RELEASE_NOTES_v0.8.4]]** - 批量章节摘要、AI 用户交互工具、记忆管理增强
 - **[[v0.8.3|RELEASE_NOTES_v0.8.3]]** - 章节内容懒加载、角色设定管理
 - **[[v0.8.2|RELEASE_NOTES_v0.8.2]]** - 术语管理增强、AI 工具优化
-- **[[v0.8.1|RELEASE_NOTES_v0.8.1]]** - UI 改进、性能优化
 
 [查看所有更新日志](https://github.com/rozx/Tsukuyomi/releases)
 
