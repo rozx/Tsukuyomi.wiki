@@ -33,11 +33,11 @@
 
 查看最近的版本更新：
 
+- **[[v0.11.1|RELEASE_NOTES_v0.11.1]]** - 同步待同步徽标补齐记忆变更、Gist 修订历史支持 manifest 新布局恢复、持续削减 CRAP 并加固回归测试
 - **[[v0.11.0|RELEASE_NOTES_v0.11.0]]** - Fallow 代码质量工程化、全仓复杂度削减、云同步与撤销恢复加固、测试框架迁移至 Vitest + Istanbul
 - **[[v0.10.1|RELEASE_NOTES_v0.10.1]]** - 记忆系统重构、章节嵌入与混合检索、同步引擎 Manifest 化、移动端与平板端全新设计、设备变体架构
 - **[[v0.9.4|RELEASE_NOTES_v0.9.4]]** - AI 助手面板整合、单段落处理优化、多模型推理支持、同步合并策略优化与快速入门指南
 - **[[v0.9.3|RELEASE_NOTES_v0.9.3]]** - 书籍详情页升级、Gist 数据同步、AI 引擎架构重构、模型 CORS 代理与自定义 HTTP 头
-- **[[v0.9.2|RELEASE_NOTES_v0.9.2]]** - AI 翻译引擎重构、进度面板工具调用可视化、待办提醒、章节过滤
 
 [查看所有更新日志](https://github.com/rozx/Tsukuyomi/releases)
 
