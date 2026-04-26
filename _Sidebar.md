@@ -8,8 +8,9 @@
 - [[书籍列表页|books-page-guide]]
 - [[AI 模型配置|ai-models-guide]]
 - [[聊天助手|chat-assistant-guide]]
-- [[顶部工具栏|toolbar-guide]]
+- [[系统栏与导航|toolbar-guide]]
 - [[设置说明|settings-guide]]
+- [[本地嵌入|local-embedding]]
 
 **书籍详情页**
 - [[书籍详情页概览|book-details-overview]]
@@ -27,4 +28,4 @@
 
 ---
 
-**[[📋 更新日志|RELEASE_NOTES_v0.11.1]]**
+**[[📋 更新日志|RELEASE_NOTES_v0.12.1]]**
