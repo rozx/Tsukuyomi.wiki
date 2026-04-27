@@ -15,7 +15,7 @@
 - **[[主页介绍|library-guide]]** - 主页桌面 / 平板 / 移动三变体说明：继续阅读 hero、Workbench Metrics、快捷操作、最近编辑
 - **[[书籍列表页|books-page-guide]]** - 书籍列表页功能详解、搜索排序、批量操作和管理技巧
 - **[[AI 模型配置|ai-models-guide]]** - AI 模型的配置、管理和最佳实践指南
-- **[[聊天助手|chat-assistant-guide]]** - 聊天助手功能详解、使用技巧和最佳实践
+- **[[月詠 · 聊天助手|chat-assistant-guide]]** - 月詠人格、聊天助手功能详解、使用技巧、译文纯净度保证
 - **[[系统栏与导航|toolbar-guide]]** - 桌面 sysbar + 图标轨道、平板 / 移动端紧凑 sysbar、AI 思考 / 同步 / 消息历史 / 右栏面板入口完整说明
 - **[[设置说明|settings-guide]]** - 设置弹窗功能详解、配置选项和最佳实践
 - **[[本地嵌入|local-embedding]]** - 本地嵌入引擎完整说明：gte-multilingual-base 模型、WebGPU/WASM 后端、批量嵌入面板、模型版本与 stale 重算、同步 sync gate、故障排查
