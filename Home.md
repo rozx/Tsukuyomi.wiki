@@ -34,11 +34,11 @@
 
 查看最近的版本更新：
 
+- **[[v0.13.0|RELEASE_NOTES_v0.13.0]]** - 月詠（Tsukuyomi）AI 助手人格化、同步墓碑生命周期 v3 根因重写、章节嵌入抖动修复、角色 / 术语命名规则改进、Todo 跨 chunk 清理与会话 bookId 修复、TDD 强制工作流
 - **[[v0.12.1|RELEASE_NOTES_v0.12.1]]** - 桌面端工作台重设计、sysbar / 图标轨道 / 聊天进度面板拆分、tsukuyomi-sky 主题统一、ETag 漂移与修订恢复加固、Todo 工作流状态校验、平板 100dvh 适配
 - **[[v0.11.1|RELEASE_NOTES_v0.11.1]]** - 同步待同步徽标补齐记忆变更、Gist 修订历史支持 manifest 新布局恢复、持续削减 CRAP 并加固回归测试
 - **[[v0.11.0|RELEASE_NOTES_v0.11.0]]** - Fallow 代码质量工程化、全仓复杂度削减、云同步与撤销恢复加固、测试框架迁移至 Vitest + Istanbul
 - **[[v0.10.1|RELEASE_NOTES_v0.10.1]]** - 记忆系统重构、章节嵌入与混合检索、同步引擎 Manifest 化、移动端与平板端全新设计、设备变体架构
-- **[[v0.9.4|RELEASE_NOTES_v0.9.4]]** - AI 助手面板整合、单段落处理优化、多模型推理支持、同步合并策略优化与快速入门指南
 
 [查看所有更新日志](https://github.com/rozx/Tsukuyomi/releases)
 
