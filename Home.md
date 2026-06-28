@@ -34,11 +34,11 @@
 
 查看最近的版本更新：
 
+- **[[v0.14.1|RELEASE_NOTES_v0.14.1]]** - 修复虚拟滚动章节顶部多出空白（头部偏移重复计入）、底部导航可达；短章节编辑段落时用弹性留白把上下章导航钉在面板底部，不再被顶动
 - **[[v0.14.0|RELEASE_NOTES_v0.14.0]]** - 章节段落虚拟滚动 + 自定义滚动条、全仓代码质量重构与 quality-check:ci 门禁、原文格式化按钮、月詠上下文压缩触发修复、安全与正确性评审加固、依赖大升级
 - **[[v0.13.0|RELEASE_NOTES_v0.13.0]]** - 月詠（Tsukuyomi）AI 助手人格化、同步墓碑生命周期 v3 根因重写、章节嵌入抖动修复、角色 / 术语命名规则改进、Todo 跨 chunk 清理与会话 bookId 修复、TDD 强制工作流
 - **[[v0.12.1|RELEASE_NOTES_v0.12.1]]** - 桌面端工作台重设计、sysbar / 图标轨道 / 聊天进度面板拆分、tsukuyomi-sky 主题统一、ETag 漂移与修订恢复加固、Todo 工作流状态校验、平板 100dvh 适配
 - **[[v0.11.1|RELEASE_NOTES_v0.11.1]]** - 同步待同步徽标补齐记忆变更、Gist 修订历史支持 manifest 新布局恢复、持续削减 CRAP 并加固回归测试
-- **[[v0.11.0|RELEASE_NOTES_v0.11.0]]** - Fallow 代码质量工程化、全仓复杂度削减、云同步与撤销恢复加固、测试框架迁移至 Vitest + Istanbul
 
 [查看所有更新日志](https://github.com/rozx/Tsukuyomi/releases)
 
