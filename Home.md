@@ -18,7 +18,7 @@
 - **[[月詠 · 聊天助手|chat-assistant-guide]]** - 月詠人格、聊天助手功能详解、使用技巧、译文纯净度保证
 - **[[系统栏与导航|toolbar-guide]]** - 桌面 sysbar + 图标轨道、平板 / 移动端紧凑 sysbar、AI 思考 / 同步 / 消息历史 / 右栏面板入口完整说明
 - **[[设置说明|settings-guide]]** - 设置弹窗功能详解、配置选项和最佳实践
-- **[[本地嵌入|local-embedding]]** - 本地嵌入引擎完整说明：gte-multilingual-base 模型、WebGPU/WASM 后端、批量嵌入面板、模型版本与 stale 重算、同步 sync gate、故障排查
+- **[[本地嵌入|local-embedding]]** - 本地嵌入引擎完整说明：gte-multilingual-base 模型（CLS pooling）、WebGPU/WASM 后端、批量嵌入面板、长文分段嵌入、模型版本与 stale 重算、同步 sync gate、故障排查
 
 ### 书籍详情页
 
@@ -34,11 +34,11 @@
 
 查看最近的版本更新：
 
+- **[[v0.14.3|RELEASE_NOTES_v0.14.3]]** - 思考与输出合并为单一时间线、嵌入模型对齐 GTE 官方 CLS 方案、记忆/章节语义检索重写（绝对置信度 + RRF + 长文分段）、翻译流程 Todo 与 preparing 阶段优化
 - **[[v0.14.2|RELEASE_NOTES_v0.14.2]]** - 书籍级翻译设置与本书模型覆盖、检查更新工作区、跨设备同步和修订恢复加固、长对话与翻译持久化可靠性修复
 - **[[v0.14.1|RELEASE_NOTES_v0.14.1]]** - 修复虚拟滚动章节顶部多出空白（头部偏移重复计入）、底部导航可达；短章节编辑段落时用弹性留白把上下章导航钉在面板底部，不再被顶动
 - **[[v0.14.0|RELEASE_NOTES_v0.14.0]]** - 章节段落虚拟滚动 + 自定义滚动条、全仓代码质量重构与 quality-check:ci 门禁、原文格式化按钮、月詠上下文压缩触发修复、安全与正确性评审加固、依赖大升级
 - **[[v0.13.0|RELEASE_NOTES_v0.13.0]]** - 月詠（Tsukuyomi）AI 助手人格化、同步墓碑生命周期 v3 根因重写、章节嵌入抖动修复、角色 / 术语命名规则改进、Todo 跨 chunk 清理与会话 bookId 修复、TDD 强制工作流
-- **[[v0.12.1|RELEASE_NOTES_v0.12.1]]** - 桌面端工作台重设计、sysbar / 图标轨道 / 聊天进度面板拆分、tsukuyomi-sky 主题统一、ETag 漂移与修订恢复加固、Todo 工作流状态校验、平板 100dvh 适配
 
 [查看所有更新日志](https://github.com/rozx/Tsukuyomi/releases)
 
