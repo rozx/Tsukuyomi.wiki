@@ -16,6 +16,7 @@
 - **[[书籍列表页|books-page-guide]]** - 书籍列表页功能详解、搜索排序、批量操作和管理技巧
 - **[[AI 模型配置|ai-models-guide]]** - AI 模型的配置、管理和最佳实践指南
 - **[[月詠 · 聊天助手|chat-assistant-guide]]** - 月詠人格、聊天助手功能详解、使用技巧、译文纯净度保证
+- **[[AI 导入工作台|import-guide]]** - 网址与文件来源、格式支持、元信息搜索、网站限制、草稿与方案、部分导入、暂停恢复、撤销条件及与翻译的互斥
 - **[[系统栏与导航|toolbar-guide]]** - 桌面 sysbar + 图标轨道、平板 / 移动端紧凑 sysbar、AI 思考 / 同步 / 消息历史 / 右栏面板入口完整说明
 - **[[设置说明|settings-guide]]** - 设置弹窗功能详解、配置选项和最佳实践
 - **[[本地嵌入|local-embedding]]** - 本地嵌入引擎完整说明：gte-multilingual-base 模型（CLS pooling）、WebGPU/WASM 后端、批量嵌入面板、长文分段嵌入、模型版本与 stale 重算、同步 sync gate、故障排查

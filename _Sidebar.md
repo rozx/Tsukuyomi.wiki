@@ -8,6 +8,7 @@
 - [[书籍列表页|books-page-guide]]
 - [[AI 模型配置|ai-models-guide]]
 - [[月詠 · 聊天助手|chat-assistant-guide]]
+- [[AI 导入工作台|import-guide]]
 - [[系统栏与导航|toolbar-guide]]
 - [[设置说明|settings-guide]]
 - [[本地嵌入|local-embedding]]
