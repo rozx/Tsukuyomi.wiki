@@ -18,7 +18,7 @@
 - **[[月詠 · 聊天助手|chat-assistant-guide]]** - 月詠人格、聊天助手功能详解、使用技巧、译文纯净度保证
 - **[[AI 导入工作台|import-guide]]** - 网址与文件导入、标签与元信息、批量提取与拆章、草稿整理、更新配方、部分导入、暂停恢复及撤销条件
 - **[[系统栏与导航|toolbar-guide]]** - 桌面 sysbar + 图标轨道、平板 / 移动端紧凑 sysbar、AI 思考 / 同步 / 消息历史 / 右栏面板入口完整说明
-- **[[设置说明|settings-guide]]** - 设置弹窗功能详解、配置选项和最佳实践
+- **[[设置说明|settings-guide]]** - 设置页各选项卡详解：AI 模型、代理设置、网站映射与 Firecrawl 回退、API Keys、同步等
 - **[[本地嵌入|local-embedding]]** - 本地嵌入引擎完整说明：gte-multilingual-base 模型（CLS pooling）、WebGPU/WASM 后端、批量嵌入面板、长文分段嵌入、模型版本与 stale 重算、同步 sync gate、故障排查
 
 ### 书籍详情页
