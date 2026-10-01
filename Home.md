@@ -1,17 +1,18 @@
+> 🌐 **简体中文** · [[繁體中文|Home-zh-TW]] · [[English|Home-en-US]]
+
 # Tsukuyomi (月詠) - 帮助文档
 
 欢迎来到 **Tsukuyomi** 的帮助文档 Wiki！这里包含了完整的使用指南、开发文档和发布说明。
 
-> 🌙 **Tsukuyomi (月詠)** 是一个利用 AI 模型（如 GPT、Claude、Gemini）进行日本轻小说翻译的现代化工具。
+> 🌙 **Tsukuyomi (月詠)** 是一个利用 AI 模型（如 GPT、Claude、Gemini）翻译小说的现代化工具：原文不限语言，可译为简体中文、繁體中文或 English，对日文网络小说与轻小说有专门支持。
 
 ---
 
 ## 📚 用户帮助文档
 
-
 ### 使用指南
 
-- **[[快速开始|front-page]]** - Tsukuyomi 翻译器核心功能介绍和快速入门
+- **[[快速开始|front-page]]** - 快速开始：界面与书籍目标语言、模型配置、建书与导入、翻译编辑、术语角色记忆和数据同步
 - **[[主页介绍|library-guide]]** - 主页桌面 / 平板 / 移动三变体说明：继续阅读 hero、Workbench Metrics、快捷操作、最近编辑
 - **[[书籍列表页|books-page-guide]]** - 书籍列表页功能详解、搜索排序、批量操作和管理技巧
 - **[[AI 模型配置|ai-models-guide]]** - AI 模型的配置、管理和最佳实践指南

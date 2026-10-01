@@ -1,0 +1,68 @@
+> 🌐 [[简体中文|Home]] · **繁體中文** · [[English|Home-en-US]]
+
+# Tsukuyomi (月詠) - 說明文件
+
+歡迎來到 **Tsukuyomi** 的說明文件 Wiki！這裡包含完整的使用指南、開發文件和發布說明。
+
+> 🌙 **Tsukuyomi (月詠)** 是一個利用 AI 模型（如 GPT、Claude、Gemini）翻譯小說的現代化工具：原文不限語言，可譯為簡體中文、繁體中文或 English，對日文網路小說與輕小說有專門支援。
+
+---
+
+## 📚 使用者說明文件
+
+### 使用指南
+
+- **[[快速開始|front-page-zh-TW]]** - 快速開始：介面與書籍目標語言、模型設定、建立書籍與匯入、翻譯編輯、術語角色記憶和資料同步
+- **[[主頁介紹|library-guide-zh-TW]]** - 主頁桌面 / 平板 / 移動三變體說明：繼續閱讀 hero、Workbench Metrics、快捷操作、最近編輯
+- **[[書籍列表頁|books-page-guide-zh-TW]]** - 書籍列表頁功能詳解、搜索排序、批量操作和管理技巧
+- **[[AI 模型配置|ai-models-guide-zh-TW]]** - AI 模型的配置、管理和最佳實踐指南
+- **[[月詠 · 聊天助手|chat-assistant-guide-zh-TW]]** - 月詠人格、聊天助手功能詳解、使用技巧、譯文純淨度保證
+- **[[AI 導入工作台|import-guide-zh-TW]]** - 網址與文件導入、標籤與元信息、批量提取與拆章、草稿整理、更新配方、部分導入、暫停恢復及撤銷條件
+- **[[系統欄與導航|toolbar-guide-zh-TW]]** - 桌面 sysbar + 圖標軌道、平板 / 移動端緊湊 sysbar、AI 思考 / 同步 / 消息歷史 / 右欄面板入口完整說明
+- **[[設定說明|settings-guide-zh-TW]]** - 設定頁各選項卡詳解：AI 模型、代理設定、網站映射與 Firecrawl 回退、API Keys、同步等
+- **[[本地嵌入|local-embedding-zh-TW]]** - 本地嵌入引擎完整說明：gte-multilingual-base 模型（CLS pooling）、WebGPU/WASM 後端、批量嵌入面板、長文分段嵌入、模型版本與 stale 重算、同步 sync gate、故障排查
+
+### 書籍詳情頁
+
+- **[[書籍詳情頁概覽|book-details-overview-zh-TW]]** - 書籍詳情頁桌面 / 平板 / 移動佈局，BOOK 卡 + 可折疊 SETTINGS + 目錄、三種編輯模式、搜索快捷鍵、AI 上下文檢索
+- **[[章節管理|book-details-chapters-zh-TW]]** - 卷和章節的創建、編輯、刪除、排序和組織管理
+- **[[內容編輯|book-details-editing-zh-TW]]** - 編輯模式、段落編輯、撤銷重做、搜索替換等功能詳解
+- **[[AI 翻譯功能|book-details-translation-zh-TW]]** - AI 翻譯、潤色、校對功能的使用方法和最佳實踐
+- **[[術語管理|book-details-terminology-zh-TW]]** - 術語庫的創建、管理和使用,確保翻譯一致性
+- **[[角色設定管理|book-details-characters-zh-TW]]** - 角色信息的管理和使用,提升 AI 翻譯準確性
+- **[[記憶管理|book-details-memory-zh-TW]]** - 記憶庫的創建和管理,為 AI 提供豐富的上下文信息
+
+### 📋 更新紀錄
+
+查看最近的版本更新：
+
+- **[[v0.16.2|RELEASE_NOTES_v0.16.2]]** - AI 廠商層遷移至 Vercel AI SDK、廠商實測上下文用量與統一壓縮、models.dev 模型資料、可用性測試、思考等級及手機端 AI 頁重設計
+- **[[v0.16.1|RELEASE_NOTES_v0.16.1]]** - 桌面版應用內自動更新、頁腳更新徽標、安全重啓保護、便攜 ZIP / AppImage 分發及主題顏色修復
+- **[[v0.16.0|RELEASE_NOTES_v0.16.0]]** - AI 導入工作台、批量提取與拆章、標籤導入、來源配方與檢查更新重做、跨設備段落合併及抓取修復
+- **[[v0.15.0|RELEASE_NOTES_v0.15.0]]** - novel18 年齡確認抓取、待辦自動推進、翻譯尾塊合併與平板彈出層修復
+- **[[v0.14.4|RELEASE_NOTES_v0.14.4]]** - 修復書籍標題含首尾空白 / 全角空格 / 零寬字符 / NFD 分解形式時刪除確認框無法通過校驗、書籍刪不掉的問題
+
+[查看所有更新紀錄](https://github.com/rozx/Tsukuyomi/releases)
+
+---
+
+## 🛠️ 開發者文件
+
+- **[[建置故障排查|BUILD_TROUBLESHOOTING]]** - 建置問題診斷和解決方案
+- **[[主題指南|THEME_GUIDE]]** - 自訂主題開發指南
+- **[[翻譯指南|TRANSLATION_GUIDE]]** - 為 Tsukuyomi 貢獻翻譯
+
+> 更新紀錄正文與開發者文件僅提供簡體中文。
+
+---
+
+## 🔗 相關連結
+
+- [GitHub 儲存庫](https://github.com/rozx/Tsukuyomi)
+- [問題回報](https://github.com/rozx/Tsukuyomi/issues)
+- [討論區](https://github.com/rozx/Tsukuyomi/discussions)
+- [發布頁面](https://github.com/rozx/Tsukuyomi/releases)
+
+---
+
+> 💡 **提示**: 使用右側的側邊欄快速導覽到各個文件章節。

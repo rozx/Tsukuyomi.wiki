@@ -1,0 +1,68 @@
+> 🌐 [[简体中文|Home]] · [[繁體中文|Home-zh-TW]] · **English**
+
+# Tsukuyomi (月詠) - Help
+
+Welcome to the **Tsukuyomi** help wiki! It has the full user guides, developer docs, and release notes.
+
+> 🌙 **Tsukuyomi (月詠)** is a modern tool for translating novels with AI models such as GPT, Claude, and Gemini: any source language into Simplified Chinese, Traditional Chinese, or English, with dedicated support for Japanese web novels and light novels.
+
+---
+
+## 📚 User guides
+
+### User guides
+
+- **[[Quick start|front-page-en-US]]** - Quick start: interface and target language, model configuration, book creation and import, translation, editing, terms, characters, memories, and sync
+- **[[Home page|library-guide-en-US]]** - Desktop, tablet, and mobile home layouts: continue reading, workbench metrics, quick actions, and recent edits
+- **[[Book library|books-page-guide-en-US]]** - Search, sorting, batch actions, and book management
+- **[[AI model configuration|ai-models-guide-en-US]]** - Configure and manage AI models and choose task defaults
+- **[[Chat assistant|chat-assistant-guide-en-US]]** - Assistant behavior, useful requests, and keeping personality out of translated prose
+- **[[AI import workbench|import-guide-en-US]]** - URL and file imports, tags and metadata, batch extraction and chapter splitting, draft organization, update recipes, partial imports, pause and resume, and undo conditions
+- **[[System bar and navigation|toolbar-guide-en-US]]** - Desktop system bar and icon rail; compact tablet and mobile bars; thinking, sync, message history, and side panels
+- **[[Application settings|settings-guide-en-US]]** - General, display, network, scraping, embeddings, translation, synchronization, and backup settings
+- **[[Local embeddings|local-embedding-en-US]]** - Install and manage local embeddings, memory search, chapter search, and troubleshooting
+
+### Book details
+
+- **[[Book details overview|book-details-overview-en-US]]** - Book metadata, reading, workspace navigation, and translation settings
+- **[[Chapter management|book-details-chapters-en-US]]** - Volumes, chapters, updates, ordering, and chapter operations
+- **[[Paragraph editing|book-details-editing-en-US]]** - Edit original paragraphs and translation versions, split and merge, and undo
+- **[[Translation workflow|book-details-translation-en-US]]** - Single-paragraph and batch translation, polishing, proofreading, progress, and multiple versions
+- **[[Terminology management|book-details-terminology-en-US]]** - Create, edit, import, and use terminology to keep translations consistent
+- **[[Character settings|book-details-characters-en-US]]** - Character names, aliases, descriptions, speech styles, and translated names
+- **[[Story memories|book-details-memory-en-US]]** - Create and manage shared story memories, search, preview, and AI reference usage
+
+### 📋 Release notes
+
+Recent releases:
+
+- **[[v0.16.2|RELEASE_NOTES_v0.16.2]]** - AI providers moved to the Vercel AI SDK; measured context usage and unified compaction; models.dev metadata; availability tests, thinking levels, and a redesigned mobile AI page
+- **[[v0.16.1|RELEASE_NOTES_v0.16.1]]** - In-app desktop updates, footer update badge, safe restart protection, portable ZIP and AppImage distributions, and theme color fixes
+- **[[v0.16.0|RELEASE_NOTES_v0.16.0]]** - AI import workbench, batch extraction and chapter splitting, tag import, source recipes and redesigned updates, cross-device paragraph merging, and scraping fixes
+- **[[v0.15.0|RELEASE_NOTES_v0.15.0]]** - novel18 age-verification scraping, automatic todo advancement, final translation chunk merging, and tablet popover fixes
+- **[[v0.14.4|RELEASE_NOTES_v0.14.4]]** - Fixed book deletion confirmation for titles with surrounding whitespace, full-width spaces, zero-width characters, or Unicode NFD decomposition
+
+[All release notes](https://github.com/rozx/Tsukuyomi/releases)
+
+---
+
+## 🛠️ Developer docs
+
+- **[[Build troubleshooting|BUILD_TROUBLESHOOTING]]** - Diagnosing and fixing build problems
+- **[[Theme guide|THEME_GUIDE]]** - Developing custom themes
+- **[[Translation guide|TRANSLATION_GUIDE]]** - Contributing translations to Tsukuyomi
+
+> Release note bodies and developer docs are available in Simplified Chinese only.
+
+---
+
+## 🔗 Links
+
+- [GitHub repository](https://github.com/rozx/Tsukuyomi)
+- [Issues](https://github.com/rozx/Tsukuyomi/issues)
+- [Discussions](https://github.com/rozx/Tsukuyomi/discussions)
+- [Releases](https://github.com/rozx/Tsukuyomi/releases)
+
+---
+
+> 💡 **Tip**: use the sidebar on the right to jump between documents.
