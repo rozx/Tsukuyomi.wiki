@@ -20,7 +20,7 @@
 - **[[AI 導入工作台|import-guide-zh-TW]]** - 網址與文件導入、標籤與元信息、批量提取與拆章、草稿整理、更新配方、部分導入、暫停恢復及撤銷條件
 - **[[系統欄與導航|toolbar-guide-zh-TW]]** - 桌面 sysbar + 圖標軌道、平板 / 移動端緊湊 sysbar、AI 思考 / 同步 / 消息歷史 / 右欄面板入口完整說明
 - **[[設定說明|settings-guide-zh-TW]]** - 設定頁各選項卡詳解：AI 模型、代理設定、網站對應與 Firecrawl 備援、API Keys、同步等
-- **[[本地嵌入|local-embedding-zh-TW]]** - 本地嵌入引擎完整說明：gte-multilingual-base 模型（CLS pooling）、WebGPU/WASM 後端、批量嵌入面板、長文分段嵌入、模型版本與 stale 重算、同步 sync gate、故障排查
+- **[[本地嵌入|local-embedding-zh-TW]]** - 本地嵌入引擎完整說明：bekko-embedding-v1-a25m 模型（384 維 mean pooling）、Web Worker 推論與 WebGPU/WASM 後端、向量索引面板、長文分段嵌入、模型版本與 stale 重算、同步 sync gate、故障排查
 
 ### 書籍詳情頁
 
@@ -36,11 +36,11 @@
 
 查看最近的版本更新：
 
+- **[[v0.18.0|RELEASE_NOTES_v0.18.0]]** - 同步協定 v6 依章節小組增量同步、大型書庫同步與遺留檔案清理、修訂歷史依書歸組、本機嵌入改用 Bekko 模型並移入 Worker、「向量索引」面板重做
 - **[[v0.17.0|RELEASE_NOTES_v0.17.0]]** - 簡中 / 繁中 / 英文三語言介面與說明文件、按書設定譯文目標語言、Firecrawl 抓取備援與網站對應、書籍更新檢查只讀目錄及同步協議 v4
 - **[[v0.16.2|RELEASE_NOTES_v0.16.2]]** - AI 廠商層遷移至 Vercel AI SDK、廠商實測上下文用量與統一壓縮、models.dev 模型資料、可用性測試、思考等級及手機端 AI 頁重設計
 - **[[v0.16.1|RELEASE_NOTES_v0.16.1]]** - 桌面版應用內自動更新、頁腳更新徽標、安全重啓保護、便攜 ZIP / AppImage 分發及主題顏色修復
 - **[[v0.16.0|RELEASE_NOTES_v0.16.0]]** - AI 導入工作台、批量提取與拆章、標籤導入、來源配方與檢查更新重做、跨設備段落合併及抓取修復
-- **[[v0.15.0|RELEASE_NOTES_v0.15.0]]** - novel18 年齡確認抓取、待辦自動推進、翻譯尾塊合併與平板彈出層修復
 
 [查看所有更新紀錄](https://github.com/rozx/Tsukuyomi/releases)
 

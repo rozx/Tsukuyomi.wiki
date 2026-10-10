@@ -36,11 +36,11 @@ Welcome to the **Tsukuyomi** help wiki! It has the full user guides, developer d
 
 Recent releases:
 
+- **[[v0.18.0|RELEASE_NOTES_v0.18.0]]** - Sync protocol v6 with chapter-group incremental sync, large-library sync and leftover file cleanup, revision history grouped by book, local embeddings switched to Bekko in a Worker, and a redesigned Vector index panel
 - **[[v0.17.0|RELEASE_NOTES_v0.17.0]]** - Three-language UI and help (Simplified Chinese, Traditional Chinese, English), per-book translation target language, Firecrawl fetch fallback and site mappings, catalog-only update checks, and sync protocol v4
 - **[[v0.16.2|RELEASE_NOTES_v0.16.2]]** - AI providers moved to the Vercel AI SDK; measured context usage and unified compaction; models.dev metadata; availability tests, thinking levels, and a redesigned mobile AI page
 - **[[v0.16.1|RELEASE_NOTES_v0.16.1]]** - In-app desktop updates, footer update badge, safe restart protection, portable ZIP and AppImage distributions, and theme color fixes
 - **[[v0.16.0|RELEASE_NOTES_v0.16.0]]** - AI import workbench, batch extraction and chapter splitting, tag import, source recipes and redesigned updates, cross-device paragraph merging, and scraping fixes
-- **[[v0.15.0|RELEASE_NOTES_v0.15.0]]** - novel18 age-verification scraping, automatic todo advancement, final translation chunk merging, and tablet popover fixes
 
 [All release notes](https://github.com/rozx/Tsukuyomi/releases)
 
