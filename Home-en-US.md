@@ -36,11 +36,11 @@ Welcome to the **Tsukuyomi** help wiki! It has the full user guides, developer d
 
 Recent releases:
 
+- **[[v0.19.1|RELEASE_NOTES_v0.19.1]]** - Fixes the endless retry loop when source alignment validation rejected short lines such as 「はい」 (#135); the check now tolerates full-width/half-width, ellipsis, emoji-variant and letter-case differences in symbol-only, emoji, kaomoji and short English paragraphs
 - **[[v0.19.0|RELEASE_NOTES_v0.19.0]]** - Native Anthropic (Claude) provider and a Send temperature switch, update checks straight from the bookshelf including Check all for updates, book instructions moved to translation settings and editable by the assistant, 「」『』 kept in Chinese translations, and per-site request queueing shared across browser tabs
 - **[[v0.18.1|RELEASE_NOTES_v0.18.1]]** - Per-site request queueing with a pause after repeated refusals, new book details and apply progress when importing from a website, chapter-level replacement review in the AI importer, and progress plus current data for settings import/export
 - **[[v0.18.0|RELEASE_NOTES_v0.18.0]]** - Sync protocol v6 with chapter-group incremental sync, large-library sync and leftover file cleanup, revision history grouped by book, local embeddings switched to Bekko in a Worker, and a redesigned Vector index panel
 - **[[v0.17.0|RELEASE_NOTES_v0.17.0]]** - Three-language UI and help (Simplified Chinese, Traditional Chinese, English), per-book translation target language, Firecrawl fetch fallback and site mappings, catalog-only update checks, and sync protocol v4
-- **[[v0.16.2|RELEASE_NOTES_v0.16.2]]** - AI providers moved to the Vercel AI SDK; measured context usage and unified compaction; models.dev metadata; availability tests, thinking levels, and a redesigned mobile AI page
 
 [All release notes](https://github.com/rozx/Tsukuyomi/releases)
 
