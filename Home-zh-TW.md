@@ -13,6 +13,7 @@
 ### 使用指南
 
 - **[[快速開始|front-page-zh-TW]]** - 快速開始：介面與書籍目標語言、模型設定、建立書籍與匯入、翻譯編輯、術語角色記憶和資料同步
+- **[[外部 Agent / MCP 接入|agent-mcp-guide-zh-TW]]** - 連接 Claude Code、Pi、Antigravity 與瀏覽器 WebMCP，使用外部 Agent 額度操控書庫與翻譯小說
 - **[[主頁介紹|library-guide-zh-TW]]** - 主頁桌面 / 平板 / 移動三變體說明：繼續閱讀 hero、Workbench Metrics、快捷操作、最近編輯
 - **[[書籍列表頁|books-page-guide-zh-TW]]** - 書籍列表頁功能詳解、搜索排序、批量操作和管理技巧
 - **[[AI 模型配置|ai-models-guide-zh-TW]]** - AI 模型的配置、管理和最佳實踐指南

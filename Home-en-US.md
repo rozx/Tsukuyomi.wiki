@@ -13,6 +13,7 @@ Welcome to the **Tsukuyomi** help wiki! It has the full user guides, developer d
 ### User guides
 
 - **[[Quick start|front-page-en-US]]** - Quick start: interface and target language, model configuration, book creation and import, translation, editing, terms, characters, memories, and sync
+- **[[External Agent / MCP|agent-mcp-guide-en-US]]** - Connect Claude Code, Pi, Antigravity, and browser WebMCP agents to manage books and translate chapters
 - **[[Home page|library-guide-en-US]]** - Desktop, tablet, and mobile home layouts: continue reading, workbench metrics, quick actions, and recent edits
 - **[[Book library|books-page-guide-en-US]]** - Search, sorting, batch actions, and book management
 - **[[AI model configuration|ai-models-guide-en-US]]** - Configure and manage AI models and choose task defaults

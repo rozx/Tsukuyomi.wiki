@@ -8,6 +8,7 @@
 
 **使用指南**
 - [[快速开始|front-page]]
+- [[外部 Agent / MCP 接入|agent-mcp-guide]]
 - [[主页介绍|library-guide]]
 - [[书籍列表页|books-page-guide]]
 - [[AI 模型配置|ai-models-guide]]
@@ -41,6 +42,7 @@
 
 **使用指南**
 - [[快速開始|front-page-zh-TW]]
+- [[外部 Agent / MCP 接入|agent-mcp-guide-zh-TW]]
 - [[主頁介紹|library-guide-zh-TW]]
 - [[書籍列表頁|books-page-guide-zh-TW]]
 - [[AI 模型配置|ai-models-guide-zh-TW]]
@@ -74,6 +76,7 @@
 
 **User guides**
 - [[Quick start|front-page-en-US]]
+- [[External Agent / MCP|agent-mcp-guide-en-US]]
 - [[Home page|library-guide-en-US]]
 - [[Book library|books-page-guide-en-US]]
 - [[AI model configuration|ai-models-guide-en-US]]
