@@ -19,16 +19,16 @@
 - **[[AI 模型配置|ai-models-guide-zh-TW]]** - AI 模型的配置、管理和最佳實踐指南
 - **[[月詠 · 聊天助手|chat-assistant-guide-zh-TW]]** - 月詠人格、聊天助手功能詳解、使用技巧、譯文純淨度保證
 - **[[AI 導入工作台|import-guide-zh-TW]]** - 網址與文件導入、標籤與元信息、批量提取與拆章、草稿整理、更新配方、部分導入、暫停恢復及撤銷條件
-- **[[系統欄與導航|toolbar-guide-zh-TW]]** - 桌面 sysbar + 圖標軌道、平板 / 移動端緊湊 sysbar、AI 思考 / 同步 / 消息歷史 / 右欄面板入口完整說明
+- **[[系統欄與導航|toolbar-guide-zh-TW]]** - 桌面 sysbar + 左欄圖標軌道、平板 / 移動端緊湊 sysbar、任務中心（含背景向量化）/ 同步 / 月詠助手 / 消息歷史入口完整說明
 - **[[設定說明|settings-guide-zh-TW]]** - 設定頁各選項卡詳解：AI 模型、代理設定、網站對應與 Firecrawl 備援、API Keys、同步等
-- **[[本地嵌入|local-embedding-zh-TW]]** - 本地嵌入引擎完整說明：bekko-embedding-v1-a25m 模型（384 維 mean pooling）、Web Worker 推論與 WebGPU/WASM 後端、向量索引面板、長文分段嵌入、模型版本與 stale 重算、同步 sync gate、故障排查
+- **[[本地嵌入|local-embedding-zh-TW]]** - 本地嵌入引擎完整說明：bekko-embedding-v1-a25m 模型（384 維 mean pooling）、Web Worker 推論與 WebGPU/WASM 後端、任務中心背景向量化區、長文分段嵌入、模型版本與 stale 重算、同步 sync gate、故障排查
 
 ### 書籍詳情頁
 
 - **[[書籍詳情頁概覽|book-details-overview-zh-TW]]** - 書籍詳情頁桌面 / 平板 / 移動佈局，BOOK 卡 + 可折疊 SETTINGS + 目錄、三種編輯模式、搜索快捷鍵、AI 上下文檢索
 - **[[章節管理|book-details-chapters-zh-TW]]** - 卷和章節的創建、編輯、刪除、排序和組織管理
 - **[[內容編輯|book-details-editing-zh-TW]]** - 編輯模式、段落編輯、撤銷重做、搜索替換等功能詳解
-- **[[AI 翻譯功能|book-details-translation-zh-TW]]** - AI 翻譯、潤色、校對功能的使用方法和最佳實踐
+- **[[AI 翻譯功能|book-details-translation-zh-TW]]** - AI 翻譯、潤色、校對，任務佇列、任務中心與批次啟動的使用方法
 - **[[術語管理|book-details-terminology-zh-TW]]** - 術語庫的創建、管理和使用,確保翻譯一致性
 - **[[角色設定管理|book-details-characters-zh-TW]]** - 角色信息的管理和使用,提升 AI 翻譯準確性
 - **[[記憶管理|book-details-memory-zh-TW]]** - 記憶庫的創建和管理,為 AI 提供豐富的上下文信息
