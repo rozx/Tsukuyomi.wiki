@@ -4,7 +4,7 @@
 
 ## 构建
 
-构建机需要 Bun、Node 和 .NET SDK 10。`velopack` npm 包与 `vpk` CLI 固定为同一版本（目前 1.2.158）。
+构建机需要 Bun、Node（`@quasar/app-vite` 3 要求 22.22 及以上，版本见 `.nvmrc`）和 .NET SDK 10。`velopack` npm 包与 `vpk` CLI 固定为同一版本（目前 1.2.158）。
 
 ```bash
 bun install --frozen-lockfile
@@ -54,3 +54,42 @@ ad-hoc 签名不会让 Apple 验证开发者身份，也不会消除 Gatekeeper 
 ## Windows 启动没有主窗口
 
 从 PowerShell 运行解压目录中的启动 EXE，检查 `[Electron]` 日志和 Puppeteer 初始化输出。保留整个便携目录，确认杀毒软件没有隔离更新组件或原生模块；不要使用历史单文件 portable 的文件布局替换新目录。
+
+## 依赖放在哪里
+
+`@quasar/app-vite` 3 要求各模式的依赖放在各自的 `/src-<mode>` 目录。本项目把根目录与 `src-electron` 组成同一个 Bun workspace：
+
+- **根 `package.json`**：渲染进程（`src/`）与构建工具的依赖。渲染进程的依赖由 Vite 打进 bundle，不会安装到打包后的应用里。
+- **`src-electron/package.json`**：`dependencies` 是主进程在运行时 `import` 的包（puppeteer 系列、velopack），构建时不进 bundle，由 Quasar 按解析到的确切版本安装到 `dist/electron/UnPackaged`；`devDependencies` 是只在构建时用的 `electron` 与 `@electron/packager`。主进程新增运行时依赖时用 `bun add --cwd src-electron <包>`，否则它会被打进 `electron-main.js`，原生模块会因此加载失败。
+- **锁文件只有根目录的 `bun.lock`**，`bun install`、`bun audit`、CI 和安全更新工作流都只需在根目录运行。
+- **`bunfig.toml` 把安装方式固定为提升式**（`linker = "hoisted"`）。Bun 对 workspace 默认用隔离式安装，那样测试无法从 `src/__tests__` 里 mock `electron`、`velopack`。提升式安装下 `src-electron/node_modules` 通常不存在，Quasar 每次构建会在该目录补跑一次 `bun install`（无变化，不到一秒）。
+- **`UnPackaged/package.json` 以根 `package.json` 为底**，所以根目录的 `overrides` 对打包后的应用同样生效；`quasar.config.ts` 的 `extendElectronPackageJson` 去掉了在那里用不上的 `workspaces` 与 `patchedDependencies`。
+
+构建时注入的常量走 `import.meta.env`：Quasar 自己的是 `import.meta.env.QUASAR_*`（如 `QUASAR_DEV`、`QUASAR_APP_URL`），项目自己的在 `quasar.config.ts` 的 `build.defineEnv` 里加，并在 `src/env.d.ts` 的 `ImportMetaEnv` 里声明类型。主进程里读取运行时环境变量（如 `ELECTRON_DEBUG`）仍用 `process.env`。
+
+## 依赖安全更新
+
+每周的 `.github/workflows/security-updates.yml` 会跑 `bun audit fix`，但它只能在上游声明的版本范围内升级。被上游范围卡住的漏洞要手动处理，本地用 `bun audit` 查看现状。
+
+- **直接依赖**：`bun update <包>` 或 `bun add <包>@<版本>`。
+- **传递依赖、修复版本在上游范围内**：`bun update <包>` 同样有效（例如 `bun update express glob minimatch`），不会写进 `package.json`。
+- **传递依赖、修复版本超出上游范围**：在 `package.json` 的 `overrides` 里按依赖方单独指定（Bun 支持嵌套写法）。不要写成顶层 `"glob": "..."`：同一个包在依赖树里常有多个大版本并存（如 `rimraf` 仍用 glob 7 的回调 API），顶层覆盖会把它们一起换掉。
+
+目前的 overrides 及可以删除的时机：
+
+| 依赖方 › 包                                          | 覆盖为                | 原因                                      | 何时删除                              |
+| ---------------------------------------------------- | --------------------- | ----------------------------------------- | ------------------------------------- |
+| `puppeteer-in-electron` › `uuid`                     | `^11.1.1`             | 上游声明 `^8.3.2`（GHSA-w5hq-g745-h8pq）  | 上游放宽范围后                        |
+| `@electron/asar` › `glob` / `minimatch`              | `^14.0.2` / `^11.0.1` | GHSA-3g3m-2fjr-6pw4 / GHSA-g3hv-75wg-m249 | `@electron/asar` 自己升到这两个版本后 |
+| `sucrase` › `glob`                                   | `^14.0.2`             | 同上（经 `tailwindcss` 3 引入）           | 升级 Tailwind 4 后                    |
+| `@typescript-eslint/typescript-estree` › `minimatch` | `^11.0.1`             | GHSA-g3hv-75wg-m249                       | typescript-eslint 自己升级后          |
+
+覆盖到的包都同时提供 CommonJS 与 ESM 入口，不要求 Node 22 的 `require(esm)`。删除某条 override 后跑一次 `bun install && bun audit` 确认没有回退。
+
+**升级 Electron 抓取相关依赖后的验证**（`puppeteer`、`puppeteer-extra`、`puppeteer-in-electron`、`electron`）：类型检查和单元测试覆盖不到主进程里的抓取链路，需要实际跑一次。
+
+```bash
+PUPPETEER_SKIP_DOWNLOAD=true bun run build:electron:app
+```
+
+启动 `dist/electron/Packaged/` 下的应用，在开发者工具里执行 `await window.electronAPI.fetch('https://example.com')`，返回 `status: 200` 且 `data` 是页面 HTML 即为正常；无界面的 Linux 环境用 `xvfb-run` 启动，并经调试端口 8315 连接主窗口。
