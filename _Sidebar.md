@@ -32,7 +32,7 @@
 - [[主题指南|THEME_GUIDE]]
 - [[翻译指南|TRANSLATION_GUIDE]]
 
-**[[📋 更新日志|RELEASE_NOTES_v0.20.0]]**
+**[[📋 更新日志|RELEASE_NOTES_v0.21.0]]**
 
 ---
 
@@ -66,7 +66,7 @@
 - [[主題指南|THEME_GUIDE]]
 - [[翻譯指南|TRANSLATION_GUIDE]]
 
-**[[📋 更新紀錄|RELEASE_NOTES_v0.20.0]]**
+**[[📋 更新紀錄|RELEASE_NOTES_v0.21.0]]**
 
 ---
 
@@ -100,4 +100,4 @@
 - [[Theme guide|THEME_GUIDE]]
 - [[Translation guide|TRANSLATION_GUIDE]]
 
-**[[📋 Release notes|RELEASE_NOTES_v0.20.0]]**
+**[[📋 Release notes|RELEASE_NOTES_v0.21.0]]**

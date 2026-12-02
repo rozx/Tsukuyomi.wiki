@@ -37,11 +37,11 @@ Welcome to the **Tsukuyomi** help wiki! It has the full user guides, developer d
 
 Recent releases:
 
+- **[[v0.21.0|RELEASE_NOTES_v0.21.0]]** - Memory relevance now takes the stronger of semantic and literal evidence, recorded source spellings always surface their memories, and recall works on chapter text without embeddings; external agents get byte-bounded chunks, next-chunk-on-submit and post-submit checks; manual edits and agents share one set of validation rules; security hardening for the desktop app, scrapers, the MCP server and Gist sync; fixes such as tablet toolbar popovers closing immediately
 - **[[v0.20.0|RELEASE_NOTES_v0.20.0]]** - Whole-chapter tasks now run through a global queue managed in the task center, with batch start and a concurrency setting; new External Agent workspace (MCP / WebMCP); AI import is now a three-step Source → Organize → Import flow; the assistant moved to the top bar with a new desk pet, plus unified page headers, buttons, and settings; model information is looked up in the latest online catalog; dependency security advisories cleared
 - **[[v0.19.2|RELEASE_NOTES_v0.19.2]]** - Desktop moves to Electron 45 to resolve security advisories (macOS 13+ now required); fixes Narou multi-page contents misdetecting the next page, extra blank lines in forewords/afterwords and AI import HTML (#137), and intermittent desktop fetch failures; vue-i18n and other dependency security updates
 - **[[v0.19.1|RELEASE_NOTES_v0.19.1]]** - Fixes the endless retry loop when source alignment validation rejected short lines such as 「はい」 (#135); the check now tolerates full-width/half-width, ellipsis, emoji-variant and letter-case differences in symbol-only, emoji, kaomoji and short English paragraphs
 - **[[v0.19.0|RELEASE_NOTES_v0.19.0]]** - Native Anthropic (Claude) provider and a Send temperature switch, update checks straight from the bookshelf including Check all for updates, book instructions moved to translation settings and editable by the assistant, 「」『』 kept in Chinese translations, and per-site request queueing shared across browser tabs
-- **[[v0.18.1|RELEASE_NOTES_v0.18.1]]** - Per-site request queueing with a pause after repeated refusals, new book details and apply progress when importing from a website, chapter-level replacement review in the AI importer, and progress plus current data for settings import/export
 
 [All release notes](https://github.com/rozx/Tsukuyomi/releases)
 
