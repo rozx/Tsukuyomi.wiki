@@ -37,11 +37,11 @@ Welcome to the **Tsukuyomi** help wiki! It has the full user guides, developer d
 
 Recent releases:
 
+- **[[v0.22.0|RELEASE_NOTES_v0.22.0]]** - Moonlit reading backgrounds, assistant expressions, on-device reranking, memory triggers, faster library sync and backups, and fixes for chat sessions across books
 - **[[v0.21.1|RELEASE_NOTES_v0.21.1]]** - Stabilize local embedding queue and rebuild flow: dual-signature chapter cache reuses vectors in place across translation, chapter title, and target-language edits; narrower edit maintenance and single-transaction inspection stop empty-chapter and single-segment memory loops; strict in-flight/failed count conservation, per-kind ETA, and multi-tab coordination; task center shows scanning and live session progress, and the memory panel banner tracks memory jobs only
 - **[[v0.21.0|RELEASE_NOTES_v0.21.0]]** - Memory relevance now takes the stronger of semantic and literal evidence, recorded source spellings always surface their memories, and recall works on chapter text without embeddings; external agents get byte-bounded chunks, next-chunk-on-submit and post-submit checks; manual edits and agents share one set of validation rules; security hardening for the desktop app, scrapers, the MCP server and Gist sync; fixes such as tablet toolbar popovers closing immediately
 - **[[v0.20.0|RELEASE_NOTES_v0.20.0]]** - Whole-chapter tasks now run through a global queue managed in the task center, with batch start and a concurrency setting; new External Agent workspace (MCP / WebMCP); AI import is now a three-step Source → Organize → Import flow; the assistant moved to the top bar with a new desk pet, plus unified page headers, buttons, and settings; model information is looked up in the latest online catalog; dependency security advisories cleared
 - **[[v0.19.2|RELEASE_NOTES_v0.19.2]]** - Desktop moves to Electron 45 to resolve security advisories (macOS 13+ now required); fixes Narou multi-page contents misdetecting the next page, extra blank lines in forewords/afterwords and AI import HTML (#137), and intermittent desktop fetch failures; vue-i18n and other dependency security updates
-- **[[v0.19.1|RELEASE_NOTES_v0.19.1]]** - Fixes the endless retry loop when source alignment validation rejected short lines such as 「はい」 (#135); the check now tolerates full-width/half-width, ellipsis, emoji-variant and letter-case differences in symbol-only, emoji, kaomoji and short English paragraphs
 
 [All release notes](https://github.com/rozx/Tsukuyomi/releases)
 
